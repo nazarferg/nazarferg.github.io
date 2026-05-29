@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>STYLESTORE | Одежда</title>
+    <style>
+        /* Глобальные стили */
+        body {
+            background: #e9ecef;          /* мягкий серо-голубой фон */
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Контейнер-карточка */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 32px;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+            padding: 30px;
+            text-align: center;
+        }
+
+        /* каталог */
+        h1 {
+            color: #ff6b9d;               /* нежно-розовый */
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        /* обувь */
+        p {
+            color: #5a5a5a;
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+       <img src="po.jpg">
+        img {
+            max-width: 90%;
+            border-radius: 40px;          /* скругление углов */
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+            margin-bottom: 25px;
+            transition: transform 0.3s;
+        }
+        img:hover {
+            transform: scale(1.02);       /* небольшое увеличение при наведении */
+        }
+
+        /* Кнопки */
+        button {
+            background-color: #a8d8ff;    /* светло-голубой */
+            color: #1e3c72;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            margin: 8px;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        button:hover {
+            background-color: #7fc4ff;
+            transform: scale(1.03);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        /* Ссылки (Telegram, О нас) */
+        .links {
+            margin: 20px 0;
+        }
+        .links a {
+            background-color: #f0f0f0;
+            color: #333;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            margin: 0 10px;
+            transition: 0.2s;
+            display: inline-block;
+        }
+        .links a:hover {
+            background-color: #e0e0e0;
+            transform: scale(1.02);
+        }
+        /* Отдельно ссылка Telegram — можно сделать цветной */
+        .links a:first-child {
+            background-color: #0088cc;
+            color: white;
+        }
+        .links a:first-child:hover {
+            background-color: #006699;
+        }
+
+        /* Подвал */
+        footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>STYLESTORE</h1>
+    <p>🔥 продажа одежды по низкой цене 🔥</p>
+
+    <!-- ВАША ФОТОГРАФИЯ -->
+    <!-- Убедитесь, что файл po.jpg лежит в той же папке, что и index.html -->
+    <img src="po.jpg" alt="Фото магазина" onerror="this.src='https://via.placeholder.com/600x400?text=Загрузите+своё+фото'; this.style.border='2px dashed red';">
+
+    <div class="links">
+        <a href="https://t.me/stylestore25" target="_blank">📱 Telegram</a>
+        <a href="about.html">📄 О нас</a>
+    </div>
+
+    <div>
+        <button onclick="tone()">👕 Кроп-топы</button>
+        <button onclick="pno()">🛍️ Каталог</button>
+    </div>
+
+    <footer>✨ Доставка по всей России | Прием заказов 24/7 ✨</footer>
+</div>
+
+<script>
+    // Функции для кнопок (показывают товары)
+    function tone() {
+        alert("🔥 Кроп-топы: от 899₽");
+    }
+    function pno() {
+        alert("👗 В каталоге: футболки, шорты, худи, платья");
+    }
+</script>
+
+</body>
+</html>

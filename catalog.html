@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог | STYLESTORE</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f4f4f4;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .message-box {
+            max-width: 600px;
+            background: white;
+            border-radius: 40px;
+            padding: 50px 30px;
+            text-align: center;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.1);
+            animation: fadeIn 0.8s ease-out;
+        }
+        h1 {
+            font-size: 48px;
+            color: #ff6b9d;
+            margin-bottom: 20px;
+        }
+        .emoji-big {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 24px;
+            color: #333;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+        .sub {
+            font-size: 18px;
+            color: #777;
+            margin-top: 20px;
+        }
+        .back-link {
+            margin-top: 30px;
+        }
+        .back-link a {
+            background-color: #0088cc;
+            color: white;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: 0.2s;
+            display: inline-block;
+        }
+        .back-link a:hover {
+            background-color: #006699;
+            transform: scale(1.02);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="message-box">
+        <div class="emoji-big">🛍️✨</div>
+        <h1>Скоро здесь будет одежда!</h1>
+        <p>Мы готовим для вас стильный каталог.<br>Следите за обновлениями — будет жарко! 🔥</p>
+        <div class="sub">А пока загляните в наш Telegram или Avito</div>
+    </div>
+    <div class="back-link">
+        <a href="index.html">← Вернуться на главную</a>
+    </div>
+</body>
+</html>
